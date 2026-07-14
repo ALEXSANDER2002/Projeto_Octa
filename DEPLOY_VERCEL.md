@@ -77,11 +77,18 @@ vercel --prod
 
 Na dashboard da Vercel, vá em **Settings > Environment Variables** e adicione:
 
+> [!IMPORTANT]
+> Se uma credencial real já tiver sido publicada no histórico do repositório, revogue-a no provedor e gere outra antes do próximo deploy. Remover o texto do arquivo não invalida uma chave exposta.
+
 ```env
-# Abacate Pay
-ABACATEPAY_API_KEY=abc_dev_1APtXaHDdeNeaFnQaga6aXmT
-ABACATEPAY_BASE_URL=https://api.abacatepay.com/v1
-ABACATEPAY_WEBHOOK_SECRET=webhook_secret_123
+# Mercado Pago
+# Copie os nomes de .env.example e preencha os valores no painel da Vercel.
+# Nunca registre credenciais reais no Git.
+MERCADO_PAGO_ACCESS_TOKEN=seu_access_token
+MERCADO_PAGO_PUBLIC_KEY=sua_public_key
+MERCADO_PAGO_SITE_ID=MLB
+MERCADO_PAGO_WEBHOOK_SECRET=seu_webhook_secret
+MERCADO_PAGO_EXTERNAL_ID_PREFIX=OCTA_
 
 # Email
 EMAIL_HOST=smtp.gmail.com
